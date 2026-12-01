@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30T23:24:10+00:00",
+  "checked": "2026-12-01T21:01:51+00:00",
   "exports": [
     {
       "hs_code": "8542",
@@ -25,65 +25,65 @@
   "dart": {
     "items": [
       {
-        "receipt": "20261201800011",
-        "received": "20261201",
-        "company": "한화에어로스페이스",
-        "report": "[기재정정]생산중단              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800011"
+        "receipt": "20261201000440",
+        "received": "20261202",
+        "company": "엘앤에프",
+        "report": "주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440"
       },
       {
-        "receipt": "20261201000015",
+        "receipt": "20261201900898",
         "received": "20261201",
-        "company": "삼성전자",
-        "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000015"
+        "company": "오스코텍",
+        "report": "대표이사변경              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900898"
       },
       {
-        "receipt": "20261201000014",
+        "receipt": "20261201900897",
         "received": "20261201",
-        "company": "삼성전자",
-        "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000014"
+        "company": "오스코텍",
+        "report": "임시주주총회결과              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900897"
       },
       {
-        "receipt": "20261201000013",
+        "receipt": "20261201900880",
         "received": "20261201",
-        "company": "삼성에스디에스",
-        "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000013"
+        "company": "드림인사이트",
+        "report": "최대주주변경              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900880"
       },
       {
-        "receipt": "20261201000011",
+        "receipt": "20261201900876",
         "received": "20261201",
-        "company": "광진실업",
-        "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000011"
+        "company": "인산가",
+        "report": "기타경영사항(자율공시)              (제10회차 무기명식 이권부 무보증 비분리형 사모 신주인수권부사채 만기전 취득 후 재매각)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900876"
       },
       {
-        "receipt": "20261201000010",
+        "receipt": "20261201900853",
         "received": "20261201",
-        "company": "삼성전자",
-        "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000010"
+        "company": "에이전트AI",
+        "report": "[기재정정]주주총회소집결의              (임시주주총회)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900853"
       },
       {
-        "receipt": "20261201000008",
+        "receipt": "20261201800891",
         "received": "20261201",
-        "company": "광진실업",
-        "report": "[기재정정]주요사항보고서(유상증자결정)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000008"
+        "company": "OCI",
+        "report": "최대주주등소유주식변동신고서              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800891"
       },
       {
-        "receipt": "20261201000007",
+        "receipt": "20261201800887",
         "received": "20261201",
-        "company": "삼성전자",
-        "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000007"
+        "company": "엘앤에프",
+        "report": "자기교환사채만기전취득결정              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800887"
       }
     ],
-    "start": "2026-11-25",
-    "end": "2026-12-01",
-    "checked_at": "2026-12-01T08:24:05+09:00"
+    "start": "2026-11-26",
+    "end": "2026-12-02",
+    "checked_at": "2026-12-02T06:01:46+09:00"
   },
   "sec": {
     "NVDA": {
@@ -507,57 +507,57 @@
     "market": {
       "state": "cached",
       "last_success": "2026-11-27T04:15:32+00:00",
-      "last_attempt": "2026-11-30T23:24:05+00:00"
+      "last_attempt": "2026-12-01T21:01:48+00:00"
     },
     "forecast": {
       "state": "pending",
       "last_success": "2026-11-26T06:44:26+00:00",
-      "last_attempt": "2026-11-30T23:24:09+00:00"
+      "last_attempt": "2026-12-01T21:01:50+00:00"
     },
     "dart": {
       "state": "ok",
-      "last_success": "2026-11-30T23:24:04+00:00",
-      "last_attempt": "2026-11-30T23:24:04+00:00"
+      "last_success": "2026-12-01T21:01:45+00:00",
+      "last_attempt": "2026-12-01T21:01:45+00:00"
     },
     "exports:8542": {
       "state": "ok",
-      "last_success": "2026-11-30T03:27:03+00:00",
-      "last_attempt": "2026-11-30T03:27:03+00:00"
+      "last_success": "2026-12-01T21:01:43+00:00",
+      "last_attempt": "2026-12-01T21:01:43+00:00"
     },
     "exports:3304": {
       "state": "ok",
-      "last_success": "2026-11-30T03:27:05+00:00",
-      "last_attempt": "2026-11-30T03:27:05+00:00"
+      "last_success": "2026-12-01T21:01:44+00:00",
+      "last_attempt": "2026-12-01T21:01:44+00:00"
     },
     "sec:NVDA": {
       "state": "ok",
-      "last_success": "2026-11-30T23:24:05+00:00",
-      "last_attempt": "2026-11-30T23:24:05+00:00"
+      "last_success": "2026-12-01T21:01:46+00:00",
+      "last_attempt": "2026-12-01T21:01:46+00:00"
     },
     "sec:AAPL": {
       "state": "ok",
-      "last_success": "2026-11-30T23:24:05+00:00",
-      "last_attempt": "2026-11-30T23:24:05+00:00"
+      "last_success": "2026-12-01T21:01:46+00:00",
+      "last_attempt": "2026-12-01T21:01:46+00:00"
     },
     "analysis:NVDA": {
       "state": "ok",
-      "last_success": "2026-11-30T03:27:08+00:00",
-      "last_attempt": "2026-11-30T03:27:08+00:00"
+      "last_success": "2026-12-01T21:01:46+00:00",
+      "last_attempt": "2026-12-01T21:01:46+00:00"
     },
     "analysis:AAPL": {
       "state": "ok",
-      "last_success": "2026-11-30T03:27:09+00:00",
-      "last_attempt": "2026-11-30T03:27:09+00:00"
+      "last_success": "2026-12-01T21:01:46+00:00",
+      "last_attempt": "2026-12-01T21:01:46+00:00"
     },
     "production": {
       "state": "ok",
-      "last_success": "2026-11-30T03:27:09+00:00",
-      "last_attempt": "2026-11-30T03:27:09+00:00"
+      "last_success": "2026-12-01T21:01:47+00:00",
+      "last_attempt": "2026-12-01T21:01:47+00:00"
     },
     "sector": {
       "state": "ok",
-      "last_success": "2026-11-30T03:27:10+00:00",
-      "last_attempt": "2026-11-30T03:27:10+00:00"
+      "last_success": "2026-12-01T21:01:47+00:00",
+      "last_attempt": "2026-12-01T21:01:47+00:00"
     }
   }
 }
