@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04T11:04:20+00:00",
+  "checked": "2026-12-05T03:39:54+00:00",
   "exports": [
     {
       "hs_code": "8542",
@@ -81,9 +81,9 @@
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000656"
       }
     ],
-    "start": "2026-11-28",
-    "end": "2026-12-04",
-    "checked_at": "2026-12-04T20:04:13+09:00"
+    "start": "2026-11-29",
+    "end": "2026-12-05",
+    "checked_at": "2026-12-05T12:39:46+09:00"
   },
   "sec": {
     "NVDA": {
@@ -345,18 +345,14 @@
     "source": "https://mba.tuck.dartmouth.edu/pages/faculty/Ken.French/data_library.html"
   },
   "market": {
-    "origin": "2026-12-03",
-    "close": 150.57,
-    "change_percent": -0.7579752175059351,
-    "checked_at": "2026-12-04T11:04:17+00:00",
+    "origin": "2026-12-04",
+    "close": 138.81,
+    "change_percent": -7.810320781032076,
+    "checked_at": "2026-12-05T03:39:49+00:00",
     "source": "https://www.nasdaq.com/market-activity/stocks/nvda/historical",
-    "revision": "0b9ff4d2a22f8bc3a64786fed953d10d7c0af2c7638de23dd7e7f21a6a215ba5",
+    "revision": "23ea2700cc15cfb3cb377afef89e1cc080c631e906fc9433f3ddb003b6708bfa",
     "forecast_message": "",
     "history": [
-      {
-        "time": "2026-10-22",
-        "actual": 212.21
-      },
       {
         "time": "2026-10-23",
         "actual": 210.96
@@ -472,92 +468,96 @@
       {
         "time": "2026-12-03",
         "actual": 150.57
+      },
+      {
+        "time": "2026-12-04",
+        "actual": 138.81
       }
     ]
   },
   "forecast": {
     "rows": [
       {
-        "time": "2026-12-04",
-        "forecast": 152.16098022460938
-      },
-      {
         "time": "2026-12-07",
-        "forecast": 150.19857788085938
+        "forecast": 138.364990234375
       },
       {
         "time": "2026-12-08",
-        "forecast": 148.25636291503906
+        "forecast": 134.05836486816406
       },
       {
         "time": "2026-12-09",
-        "forecast": 151.15029907226562
+        "forecast": 135.70578002929688
       },
       {
         "time": "2026-12-10",
-        "forecast": 157.0899658203125
+        "forecast": 141.87091064453125
+      },
+      {
+        "time": "2026-12-11",
+        "forecast": 152.6020050048828
       }
     ],
-    "origin": "2026-12-03",
-    "revision": "0b9ff4d2a22f8bc3a64786fed953d10d7c0af2c7638de23dd7e7f21a6a215ba5",
+    "origin": "2026-12-04",
+    "revision": "23ea2700cc15cfb3cb377afef89e1cc080c631e906fc9433f3ddb003b6708bfa",
     "model": "NeoQuasar/Kronos-small",
     "model_revision": "901c26c1332695a2a8f243eb2f37243a37bea320"
   },
   "refresh": {
     "market": {
       "state": "ok",
-      "last_success": "2026-12-04T11:04:13+00:00",
-      "last_attempt": "2026-12-04T11:04:13+00:00"
+      "last_success": "2026-12-05T03:39:47+00:00",
+      "last_attempt": "2026-12-05T03:39:47+00:00"
     },
     "forecast": {
       "state": "ok",
-      "last_success": "2026-12-04T11:04:17+00:00",
-      "last_attempt": "2026-12-04T11:04:17+00:00"
+      "last_success": "2026-12-05T03:39:49+00:00",
+      "last_attempt": "2026-12-05T03:39:49+00:00"
     },
     "dart": {
       "state": "ok",
-      "last_success": "2026-12-04T11:04:11+00:00",
-      "last_attempt": "2026-12-04T11:04:11+00:00"
+      "last_success": "2026-12-05T03:39:45+00:00",
+      "last_attempt": "2026-12-05T03:39:45+00:00"
     },
     "exports:8542": {
       "state": "ok",
-      "last_success": "2026-12-03T21:33:56+00:00",
-      "last_attempt": "2026-12-03T21:33:56+00:00"
+      "last_success": "2026-12-05T03:39:41+00:00",
+      "last_attempt": "2026-12-05T03:39:41+00:00"
     },
     "exports:3304": {
       "state": "ok",
-      "last_success": "2026-12-03T21:33:58+00:00",
-      "last_attempt": "2026-12-03T21:33:58+00:00"
+      "last_success": "2026-12-05T03:39:43+00:00",
+      "last_attempt": "2026-12-05T03:39:43+00:00"
     },
     "sec:NVDA": {
       "state": "ok",
-      "last_success": "2026-12-04T11:04:13+00:00",
-      "last_attempt": "2026-12-04T11:04:13+00:00"
+      "last_success": "2026-12-05T03:39:46+00:00",
+      "last_attempt": "2026-12-05T03:39:46+00:00"
     },
     "sec:AAPL": {
       "state": "ok",
-      "last_success": "2026-12-04T11:04:13+00:00",
-      "last_attempt": "2026-12-04T11:04:13+00:00"
+      "last_success": "2026-12-05T03:39:46+00:00",
+      "last_attempt": "2026-12-05T03:39:46+00:00"
     },
     "analysis:NVDA": {
       "state": "ok",
-      "last_success": "2026-12-03T21:34:00+00:00",
-      "last_attempt": "2026-12-03T21:34:00+00:00"
+      "last_success": "2026-12-05T03:39:46+00:00",
+      "last_attempt": "2026-12-05T03:39:46+00:00"
     },
     "analysis:AAPL": {
       "state": "ok",
-      "last_success": "2026-12-03T21:34:00+00:00",
-      "last_attempt": "2026-12-03T21:34:00+00:00"
+      "last_success": "2026-12-05T03:39:46+00:00",
+      "last_attempt": "2026-12-05T03:39:46+00:00"
     },
     "production": {
       "state": "ok",
-      "last_success": "2026-12-03T21:34:00+00:00",
-      "last_attempt": "2026-12-03T21:34:00+00:00"
+      "last_success": "2026-12-05T03:39:47+00:00",
+      "last_attempt": "2026-12-05T03:39:47+00:00"
     },
     "sector": {
       "state": "ok",
-      "last_success": "2026-12-03T21:34:01+00:00",
-      "last_attempt": "2026-12-03T21:34:01+00:00"
+      "last_success": "2026-12-05T03:39:47+00:00",
+      "last_attempt": "2026-12-05T03:39:47+00:00"
     }
   }
 }
