@@ -1,25 +1,25 @@
 {
-  "checked": "2026-12-12T11:52:25+00:00",
+  "checked": "2026-12-13T09:41:08+00:00",
   "exports": [
     {
       "hs_code": "8542",
       "label": "전자집적회로",
       "status": "ok",
-      "month": "202610",
-      "value_usd": 40020898731,
-      "comparison_month": "202510",
-      "comparison_usd": 13175851662,
-      "yoy_percent": 203.74
+      "month": "202611",
+      "value_usd": 45768872006,
+      "comparison_month": "202511",
+      "comparison_usd": 13954468154,
+      "yoy_percent": 227.99
     },
     {
       "hs_code": "3304",
       "label": "미용·기초화장용 제품류",
       "status": "ok",
-      "month": "202610",
-      "value_usd": 1154893360,
-      "comparison_month": "202510",
-      "comparison_usd": 753261812,
-      "yoy_percent": 53.32
+      "month": "202611",
+      "value_usd": 1169418993,
+      "comparison_month": "202511",
+      "comparison_usd": 764763301,
+      "yoy_percent": 52.91
     }
   ],
   "dart": {
@@ -81,9 +81,9 @@
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801376"
       }
     ],
-    "start": "2026-12-06",
-    "end": "2026-12-12",
-    "checked_at": "2026-12-12T20:52:09+09:00"
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "checked_at": "2026-12-13T18:40:56+09:00"
   },
   "sec": {
     "NVDA": {
@@ -302,11 +302,11 @@
       "hs_code": "8542",
       "label": "전자집적회로",
       "status": "ok",
-      "month": "202610",
-      "value_usd": 40020898731,
-      "comparison_month": "202510",
-      "comparison_usd": 13175851662,
-      "yoy_percent": 203.74
+      "month": "202611",
+      "value_usd": 45768872006,
+      "comparison_month": "202511",
+      "comparison_usd": 13954468154,
+      "yoy_percent": 227.99
     },
     "production": {
       "month": "2026-10",
@@ -348,7 +348,7 @@
     "origin": "2026-12-11",
     "close": 127.53,
     "change_percent": 1.5608823763637814,
-    "checked_at": "2026-12-12T11:52:22+00:00",
+    "checked_at": "2026-12-13T09:41:07+00:00",
     "source": "https://www.nasdaq.com/market-activity/stocks/nvda/historical",
     "revision": "7454718158817ca6c04401ba94caf30d0dfee5b6415ca40f77d4eac27b2d772f",
     "forecast_message": "",
@@ -506,8 +506,8 @@
   "refresh": {
     "market": {
       "state": "ok",
-      "last_success": "2026-12-12T11:52:19+00:00",
-      "last_attempt": "2026-12-12T11:52:19+00:00"
+      "last_success": "2026-12-13T09:41:06+00:00",
+      "last_attempt": "2026-12-13T09:41:06+00:00"
     },
     "forecast": {
       "state": "ok",
@@ -516,48 +516,48 @@
     },
     "dart": {
       "state": "ok",
-      "last_success": "2026-12-12T11:52:08+00:00",
-      "last_attempt": "2026-12-12T11:52:08+00:00"
+      "last_success": "2026-12-13T09:40:55+00:00",
+      "last_attempt": "2026-12-13T09:40:55+00:00"
     },
     "exports:8542": {
-      "state": "cached",
-      "last_success": "2026-12-10T18:08:27+00:00",
-      "last_attempt": "2026-12-12T11:51:52+00:00"
+      "state": "ok",
+      "last_success": "2026-12-13T09:40:52+00:00",
+      "last_attempt": "2026-12-13T09:40:52+00:00"
     },
     "exports:3304": {
-      "state": "cached",
-      "last_success": "2026-12-10T18:08:29+00:00",
-      "last_attempt": "2026-12-12T11:52:00+00:00"
+      "state": "ok",
+      "last_success": "2026-12-13T09:40:54+00:00",
+      "last_attempt": "2026-12-13T09:40:54+00:00"
     },
     "sec:NVDA": {
       "state": "ok",
-      "last_success": "2026-12-12T11:52:09+00:00",
-      "last_attempt": "2026-12-12T11:52:09+00:00"
+      "last_success": "2026-12-13T09:40:56+00:00",
+      "last_attempt": "2026-12-13T09:40:56+00:00"
     },
     "sec:AAPL": {
       "state": "ok",
-      "last_success": "2026-12-12T11:52:10+00:00",
-      "last_attempt": "2026-12-12T11:52:10+00:00"
+      "last_success": "2026-12-13T09:40:56+00:00",
+      "last_attempt": "2026-12-13T09:40:56+00:00"
     },
     "analysis:NVDA": {
       "state": "ok",
-      "last_success": "2026-12-12T11:52:09+00:00",
-      "last_attempt": "2026-12-12T11:52:09+00:00"
+      "last_success": "2026-12-13T09:40:56+00:00",
+      "last_attempt": "2026-12-13T09:40:56+00:00"
     },
     "analysis:AAPL": {
       "state": "ok",
-      "last_success": "2026-12-12T11:52:10+00:00",
-      "last_attempt": "2026-12-12T11:52:10+00:00"
+      "last_success": "2026-12-13T09:40:56+00:00",
+      "last_attempt": "2026-12-13T09:40:56+00:00"
     },
     "production": {
       "state": "cached",
       "last_success": "2026-12-10T18:08:33+00:00",
-      "last_attempt": "2026-12-12T11:52:10+00:00"
+      "last_attempt": "2026-12-13T09:40:56+00:00"
     },
     "sector": {
       "state": "ok",
-      "last_success": "2026-12-12T11:52:18+00:00",
-      "last_attempt": "2026-12-12T11:52:18+00:00"
+      "last_success": "2026-12-13T09:41:05+00:00",
+      "last_attempt": "2026-12-13T09:41:05+00:00"
     }
   }
 }
