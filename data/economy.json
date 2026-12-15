@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T19:12:50+00:00",
+  "checked": "2026-12-15T16:03:21+00:00",
   "exports": [
     {
       "hs_code": "8542",
@@ -25,65 +25,65 @@
   "dart": {
     "items": [
       {
-        "receipt": "20261214901244",
-        "received": "20261214",
-        "company": "KD",
-        "report": "기타시장안내              (최대주주의 의무보유 대상 확인 관련)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901244"
+        "receipt": "20261215901819",
+        "received": "20261215",
+        "company": "나인앤컴퍼니",
+        "report": "[기재정정]금전대여결정              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901819"
       },
       {
-        "receipt": "20261214901238",
-        "received": "20261214",
-        "company": "KD",
-        "report": "최대주주변경              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901238"
+        "receipt": "20261215901815",
+        "received": "20261215",
+        "company": "티에스아이",
+        "report": "[기재정정]단일판매ㆍ공급계약체결              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901815"
       },
       {
-        "receipt": "20261214901232",
-        "received": "20261214",
-        "company": "제일엠앤에스",
-        "report": "기타시장안내              (관리종목 지정사유 추가 관련 시장조치 및 상장적격성 실질심사 사유 추가 발생 관련 절차 등 미진행 )",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901232"
+        "receipt": "20261215901806",
+        "received": "20261215",
+        "company": "아시아종묘",
+        "report": "주주총회소집결의              (임시주주총회)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901806"
       },
       {
-        "receipt": "20261214901231",
-        "received": "20261214",
-        "company": "제일엠앤에스",
-        "report": "기타주요경영사항              (자본전액잠식등 사유 해소자료 제출)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901231"
+        "receipt": "20261215901795",
+        "received": "20261215",
+        "company": "셀레믹스",
+        "report": "[기재정정]최대주주변경을수반하는주식담보제공계약체결              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901795"
       },
       {
-        "receipt": "20261214901229",
-        "received": "20261214",
-        "company": "모바일어플라이언스",
-        "report": "주권매매거래정지해제              (상장폐지에 따른 정리매매 개시)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901229"
+        "receipt": "20261215901786",
+        "received": "20261215",
+        "company": "엑스페릭스",
+        "report": "전환가액의조정              (제6회차)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901786"
       },
       {
-        "receipt": "20261214901226",
-        "received": "20261214",
-        "company": "아이톡시",
-        "report": "주권매매거래정지해제              (상장폐지에 따른 정리매매 개시)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901226"
+        "receipt": "20261215801810",
+        "received": "20261215",
+        "company": "제이알글로벌리츠",
+        "report": "기타경영사항(자율공시)              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801810"
       },
       {
-        "receipt": "20261214901225",
-        "received": "20261214",
-        "company": "제일엠앤에스",
-        "report": "[기재정정]감사보고서제출              (2025사업연도)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901225"
+        "receipt": "20261215801807",
+        "received": "20261215",
+        "company": "한화리츠",
+        "report": "부동산투자회사부동산임대              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801807"
       },
       {
-        "receipt": "20261214901224",
-        "received": "20261214",
-        "company": "모바일어플라이언스",
-        "report": "기타시장안내              (코스닥시장위원회 개최 결과 및 상장폐지 결정 안내 )",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901224"
+        "receipt": "20261215801805",
+        "received": "20261215",
+        "company": "한화리츠",
+        "report": "부동산투자회사부동산임대              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801805"
       }
     ],
-    "start": "2026-12-09",
-    "end": "2026-12-15",
-    "checked_at": "2026-12-15T04:12:38+09:00"
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "checked_at": "2026-12-16T01:03:01+09:00"
   },
   "sec": {
     "NVDA": {
@@ -345,18 +345,14 @@
     "source": "https://mba.tuck.dartmouth.edu/pages/faculty/Ken.French/data_library.html"
   },
   "market": {
-    "origin": "2026-12-11",
-    "close": 127.53,
-    "change_percent": 1.5608823763637814,
-    "checked_at": "2026-12-14T19:12:49+00:00",
+    "origin": "2026-12-14",
+    "close": 123.62,
+    "change_percent": -3.0659452677801236,
+    "checked_at": "2026-12-15T16:03:17+00:00",
     "source": "https://www.nasdaq.com/market-activity/stocks/nvda/historical",
-    "revision": "7454718158817ca6c04401ba94caf30d0dfee5b6415ca40f77d4eac27b2d772f",
+    "revision": "99a1a35d6732ecc6577d1c108d7cd46b984e137c885fde3d35fc22d32ea2ef95",
     "forecast_message": "",
     "history": [
-      {
-        "time": "2026-10-30",
-        "actual": 204.64
-      },
       {
         "time": "2026-11-02",
         "actual": 202.06
@@ -472,92 +468,96 @@
       {
         "time": "2026-12-11",
         "actual": 127.53
+      },
+      {
+        "time": "2026-12-14",
+        "actual": 123.62
       }
     ]
   },
   "forecast": {
     "rows": [
       {
-        "time": "2026-12-14",
-        "forecast": 121.10082244873047
-      },
-      {
         "time": "2026-12-15",
-        "forecast": 116.41734313964844
+        "forecast": 121.5765151977539
       },
       {
         "time": "2026-12-16",
-        "forecast": 119.14757537841797
+        "forecast": 115.77657318115234
       },
       {
         "time": "2026-12-17",
-        "forecast": 126.19866943359375
+        "forecast": 117.59960174560547
       },
       {
         "time": "2026-12-18",
-        "forecast": 137.76608276367188
+        "forecast": 124.38972473144531
+      },
+      {
+        "time": "2026-12-21",
+        "forecast": 137.14254760742188
       }
     ],
-    "origin": "2026-12-11",
-    "revision": "7454718158817ca6c04401ba94caf30d0dfee5b6415ca40f77d4eac27b2d772f",
+    "origin": "2026-12-14",
+    "revision": "99a1a35d6732ecc6577d1c108d7cd46b984e137c885fde3d35fc22d32ea2ef95",
     "model": "NeoQuasar/Kronos-small",
     "model_revision": "901c26c1332695a2a8f243eb2f37243a37bea320"
   },
   "refresh": {
     "market": {
       "state": "ok",
-      "last_success": "2026-12-14T19:12:47+00:00",
-      "last_attempt": "2026-12-14T19:12:47+00:00"
+      "last_success": "2026-12-15T16:03:12+00:00",
+      "last_attempt": "2026-12-15T16:03:12+00:00"
     },
     "forecast": {
       "state": "ok",
-      "last_success": "2026-12-12T11:52:22+00:00",
-      "last_attempt": "2026-12-12T11:52:22+00:00"
+      "last_success": "2026-12-15T16:03:17+00:00",
+      "last_attempt": "2026-12-15T16:03:17+00:00"
     },
     "dart": {
       "state": "ok",
-      "last_success": "2026-12-14T19:12:36+00:00",
-      "last_attempt": "2026-12-14T19:12:36+00:00"
+      "last_success": "2026-12-15T16:03:00+00:00",
+      "last_attempt": "2026-12-15T16:03:00+00:00"
     },
     "exports:8542": {
-      "state": "ok",
+      "state": "cached",
       "last_success": "2026-12-14T19:12:32+00:00",
-      "last_attempt": "2026-12-14T19:12:32+00:00"
+      "last_attempt": "2026-12-15T16:02:44+00:00"
     },
     "exports:3304": {
-      "state": "ok",
+      "state": "cached",
       "last_success": "2026-12-14T19:12:35+00:00",
-      "last_attempt": "2026-12-14T19:12:35+00:00"
+      "last_attempt": "2026-12-15T16:02:52+00:00"
     },
     "sec:NVDA": {
       "state": "ok",
-      "last_success": "2026-12-14T19:12:38+00:00",
-      "last_attempt": "2026-12-14T19:12:38+00:00"
+      "last_success": "2026-12-15T16:03:01+00:00",
+      "last_attempt": "2026-12-15T16:03:01+00:00"
     },
     "sec:AAPL": {
       "state": "ok",
-      "last_success": "2026-12-14T19:12:38+00:00",
-      "last_attempt": "2026-12-14T19:12:38+00:00"
+      "last_success": "2026-12-15T16:03:02+00:00",
+      "last_attempt": "2026-12-15T16:03:02+00:00"
     },
     "analysis:NVDA": {
       "state": "ok",
-      "last_success": "2026-12-14T19:12:38+00:00",
-      "last_attempt": "2026-12-14T19:12:38+00:00"
+      "last_success": "2026-12-15T16:03:02+00:00",
+      "last_attempt": "2026-12-15T16:03:02+00:00"
     },
     "analysis:AAPL": {
       "state": "ok",
-      "last_success": "2026-12-14T19:12:38+00:00",
-      "last_attempt": "2026-12-14T19:12:38+00:00"
+      "last_success": "2026-12-15T16:03:03+00:00",
+      "last_attempt": "2026-12-15T16:03:03+00:00"
     },
     "production": {
       "state": "cached",
       "last_success": "2026-12-10T18:08:33+00:00",
-      "last_attempt": "2026-12-14T19:12:39+00:00"
+      "last_attempt": "2026-12-15T16:03:03+00:00"
     },
     "sector": {
       "state": "ok",
-      "last_success": "2026-12-14T19:12:47+00:00",
-      "last_attempt": "2026-12-14T19:12:47+00:00"
+      "last_success": "2026-12-15T16:03:11+00:00",
+      "last_attempt": "2026-12-15T16:03:11+00:00"
     }
   }
 }
