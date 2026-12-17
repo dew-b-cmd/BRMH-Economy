@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T09:48:07+00:00",
+  "checked": "2026-12-17T16:34:00+00:00",
   "exports": [
     {
       "hs_code": "8542",
@@ -60,30 +60,30 @@
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900845"
       },
       {
+        "receipt": "20261217800873",
+        "received": "20261217",
+        "company": "우성머티리얼스",
+        "report": "투자판단관련주요경영사항              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800873"
+      },
+      {
+        "receipt": "20261217800870",
+        "received": "20261217",
+        "company": "우성머티리얼스",
+        "report": "주주총회소집결의              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800870"
+      },
+      {
         "receipt": "20261217800854",
         "received": "20261217",
         "company": "HD현대마린솔루션",
         "report": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
         "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800854"
-      },
-      {
-        "receipt": "20261217800852",
-        "received": "20261217",
-        "company": "한화머시너리앤서비스홀딩스",
-        "report": "기타경영사항(자율공시)              (배당기준일 안내)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800852"
-      },
-      {
-        "receipt": "20261217800843",
-        "received": "20261217",
-        "company": "유안타증권",
-        "report": "최대주주등소유주식변동신고서              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800843"
       }
     ],
-    "start": "2026-12-11",
-    "end": "2026-12-17",
-    "checked_at": "2026-12-17T18:47:48+09:00"
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "checked_at": "2026-12-18T01:33:39+09:00"
   },
   "sec": {
     "NVDA": {
@@ -505,19 +505,19 @@
   },
   "refresh": {
     "market": {
-      "state": "ok",
+      "state": "cached",
       "last_success": "2026-12-17T09:47:56+00:00",
-      "last_attempt": "2026-12-17T09:47:56+00:00"
+      "last_attempt": "2026-12-17T16:33:49+00:00"
     },
     "forecast": {
-      "state": "ok",
+      "state": "pending",
       "last_success": "2026-12-17T02:25:00+00:00",
-      "last_attempt": "2026-12-17T02:25:00+00:00"
+      "last_attempt": "2026-12-17T16:33:59+00:00"
     },
     "dart": {
       "state": "ok",
-      "last_success": "2026-12-17T09:47:46+00:00",
-      "last_attempt": "2026-12-17T09:47:46+00:00"
+      "last_success": "2026-12-17T16:33:37+00:00",
+      "last_attempt": "2026-12-17T16:33:37+00:00"
     },
     "exports:8542": {
       "state": "ok",
@@ -531,33 +531,33 @@
     },
     "sec:NVDA": {
       "state": "ok",
-      "last_success": "2026-12-17T09:47:48+00:00",
-      "last_attempt": "2026-12-17T09:47:48+00:00"
+      "last_success": "2026-12-17T16:33:39+00:00",
+      "last_attempt": "2026-12-17T16:33:39+00:00"
     },
     "sec:AAPL": {
       "state": "ok",
-      "last_success": "2026-12-17T09:47:48+00:00",
-      "last_attempt": "2026-12-17T09:47:48+00:00"
+      "last_success": "2026-12-17T16:33:39+00:00",
+      "last_attempt": "2026-12-17T16:33:39+00:00"
     },
     "analysis:NVDA": {
       "state": "ok",
-      "last_success": "2026-12-16T19:55:43+00:00",
-      "last_attempt": "2026-12-16T19:55:43+00:00"
+      "last_success": "2026-12-17T16:33:39+00:00",
+      "last_attempt": "2026-12-17T16:33:39+00:00"
     },
     "analysis:AAPL": {
       "state": "ok",
-      "last_success": "2026-12-16T19:55:43+00:00",
-      "last_attempt": "2026-12-16T19:55:43+00:00"
+      "last_success": "2026-12-17T16:33:39+00:00",
+      "last_attempt": "2026-12-17T16:33:39+00:00"
     },
     "production": {
       "state": "cached",
       "last_success": "2026-12-10T18:08:33+00:00",
-      "last_attempt": "2026-12-17T09:47:48+00:00"
+      "last_attempt": "2026-12-17T16:33:40+00:00"
     },
     "sector": {
       "state": "ok",
-      "last_success": "2026-12-16T19:55:52+00:00",
-      "last_attempt": "2026-12-16T19:55:52+00:00"
+      "last_success": "2026-12-17T16:33:48+00:00",
+      "last_attempt": "2026-12-17T16:33:48+00:00"
     }
   }
 }
