@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-22T03:20:32+00:00",
+  "checked": "2026-12-22T17:34:05+00:00",
   "exports": [
     {
       "hs_code": "8542",
@@ -25,65 +25,65 @@
   "dart": {
     "items": [
       {
-        "receipt": "20261222900210",
-        "received": "20261222",
-        "company": "제이앤티씨",
-        "report": "주주명부폐쇄기간또는기준일설정              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900210"
+        "receipt": "20261222000671",
+        "received": "20261223",
+        "company": "SKAI",
+        "report": "주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000671"
       },
       {
-        "receipt": "20261222900201",
-        "received": "20261222",
-        "company": "대아티아이",
-        "report": "[기재정정]단일판매ㆍ공급계약체결              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900201"
+        "receipt": "20261222000670",
+        "received": "20261223",
+        "company": "SKAI",
+        "report": "주요사항보고서(유형자산양수결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000670"
       },
       {
-        "receipt": "20261222800207",
+        "receipt": "20261222900983",
         "received": "20261222",
-        "company": "한신공영",
-        "report": "[기재정정]단일판매ㆍ공급계약체결              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800207"
+        "company": "메쎄이상",
+        "report": "기타시장안내(관리종목지정우려종목)              (거래량 미달)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900983"
       },
       {
-        "receipt": "20261222800178",
+        "receipt": "20261222900982",
         "received": "20261222",
-        "company": "HJ중공업",
-        "report": "[기재정정]단일판매ㆍ공급계약체결              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800178"
+        "company": "모아텍",
+        "report": "기타시장안내(관리종목지정우려종목)              (거래량 미달)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900982"
       },
       {
-        "receipt": "20261222000159",
+        "receipt": "20261222900981",
         "received": "20261222",
-        "company": "유캐스트",
-        "report": "주식등의대량보유상황보고서(약식)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000159"
+        "company": "YW",
+        "report": "기타시장안내(관리종목지정우려종목)              (거래량 미달)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900981"
       },
       {
-        "receipt": "20261222000158",
+        "receipt": "20261222900979",
         "received": "20261222",
-        "company": "교보증권",
-        "report": "투자설명서(일괄신고)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000158"
+        "company": "미래에셋비전스팩4호",
+        "report": "주권매매거래정지              (상장폐지 사유발생)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900979"
       },
       {
-        "receipt": "20261222000157",
+        "receipt": "20261222900959",
         "received": "20261222",
-        "company": "프로티나",
-        "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000157"
+        "company": "디티에스",
+        "report": "단일판매ㆍ공급계약체결              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900959"
       },
       {
-        "receipt": "20261222000156",
+        "receipt": "20261222900958",
         "received": "20261222",
-        "company": "프로티나",
-        "report": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000156"
+        "company": "디티에스",
+        "report": "단일판매ㆍ공급계약체결              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900958"
       }
     ],
-    "start": "2026-12-16",
-    "end": "2026-12-22",
-    "checked_at": "2026-12-22T12:20:19+09:00"
+    "start": "2026-12-17",
+    "end": "2026-12-23",
+    "checked_at": "2026-12-23T02:33:53+09:00"
   },
   "sec": {
     "NVDA": {
@@ -507,37 +507,37 @@
     "market": {
       "state": "cached",
       "last_success": "2026-12-17T09:47:56+00:00",
-      "last_attempt": "2026-12-22T03:20:21+00:00"
+      "last_attempt": "2026-12-22T17:33:53+00:00"
     },
     "forecast": {
       "state": "pending",
       "last_success": "2026-12-17T02:25:00+00:00",
-      "last_attempt": "2026-12-22T03:20:31+00:00"
+      "last_attempt": "2026-12-22T17:34:03+00:00"
     },
     "dart": {
       "state": "ok",
-      "last_success": "2026-12-22T03:20:18+00:00",
-      "last_attempt": "2026-12-22T03:20:18+00:00"
+      "last_success": "2026-12-22T17:33:52+00:00",
+      "last_attempt": "2026-12-22T17:33:52+00:00"
     },
     "exports:8542": {
       "state": "ok",
-      "last_success": "2026-12-21T10:32:27+00:00",
-      "last_attempt": "2026-12-21T10:32:27+00:00"
+      "last_success": "2026-12-22T17:33:47+00:00",
+      "last_attempt": "2026-12-22T17:33:47+00:00"
     },
     "exports:3304": {
       "state": "ok",
-      "last_success": "2026-12-21T10:32:29+00:00",
-      "last_attempt": "2026-12-21T10:32:29+00:00"
+      "last_success": "2026-12-22T17:33:50+00:00",
+      "last_attempt": "2026-12-22T17:33:50+00:00"
     },
     "sec:NVDA": {
       "state": "ok",
-      "last_success": "2026-12-22T03:20:19+00:00",
-      "last_attempt": "2026-12-22T03:20:19+00:00"
+      "last_success": "2026-12-22T17:33:53+00:00",
+      "last_attempt": "2026-12-22T17:33:53+00:00"
     },
     "sec:AAPL": {
       "state": "ok",
-      "last_success": "2026-12-22T03:20:19+00:00",
-      "last_attempt": "2026-12-22T03:20:19+00:00"
+      "last_success": "2026-12-22T17:33:53+00:00",
+      "last_attempt": "2026-12-22T17:33:53+00:00"
     },
     "analysis:NVDA": {
       "state": "ok",
