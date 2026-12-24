@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T02:38:28+00:00",
+  "checked": "2026-12-24T10:21:13+00:00",
   "exports": [
     {
       "hs_code": "8542",
@@ -25,65 +25,65 @@
   "dart": {
     "items": [
       {
-        "receipt": "20261224900187",
+        "receipt": "20261224900951",
         "received": "20261224",
-        "company": "제이티",
-        "report": "단일판매ㆍ공급계약체결              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900187"
+        "company": "육일씨엔에쓰",
+        "report": "최대주주변경을수반하는주식담보제공계약체결              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900951"
       },
       {
-        "receipt": "20261224900184",
+        "receipt": "20261224900927",
         "received": "20261224",
-        "company": "시노펙스",
-        "report": "기업가치제고계획(자율공시)              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900184"
+        "company": "미래에셋비전스팩4호",
+        "report": "기타경영사항(자율공시)              (청산 관련 주요사항 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900927"
       },
       {
-        "receipt": "20261224900182",
+        "receipt": "20261224900918",
         "received": "20261224",
-        "company": "시노펙스",
-        "report": "주식병합결정              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900182"
-      },
-      {
-        "receipt": "20261224800174",
-        "received": "20261224",
-        "company": "HL D&I",
-        "report": "단일판매ㆍ공급계약체결              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800174"
-      },
-      {
-        "receipt": "20261224800171",
-        "received": "20261224",
-        "company": "혜인",
-        "report": "단일판매ㆍ공급계약체결              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800171"
-      },
-      {
-        "receipt": "20261224800151",
-        "received": "20261224",
-        "company": "동아제약",
-        "report": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800151"
-      },
-      {
-        "receipt": "20261224800137",
-        "received": "20261224",
-        "company": "일성건설",
+        "company": "CNT85",
         "report": "[기재정정]단일판매ㆍ공급계약체결              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800137"
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900918"
       },
       {
-        "receipt": "20261224800132",
+        "receipt": "20261224900905",
         "received": "20261224",
-        "company": "LIG디펜스앤에어로스페이스",
+        "company": "CSA 코스믹",
+        "report": "[기재정정]주식병합결정              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900905"
+      },
+      {
+        "receipt": "20261224800949",
+        "received": "20261224",
+        "company": "HDC",
+        "report": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800949"
+      },
+      {
+        "receipt": "20261224800947",
+        "received": "20261224",
+        "company": "HDC",
+        "report": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800947"
+      },
+      {
+        "receipt": "20261224800943",
+        "received": "20261224",
+        "company": "IPARK현대산업개발",
         "report": "단일판매ㆍ공급계약체결              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800132"
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800943"
+      },
+      {
+        "receipt": "20261224800942",
+        "received": "20261224",
+        "company": "IPARK현대산업개발",
+        "report": "단일판매ㆍ공급계약체결              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800942"
       }
     ],
     "start": "2026-12-18",
     "end": "2026-12-24",
-    "checked_at": "2026-12-24T11:38:13+09:00"
+    "checked_at": "2026-12-24T19:21:01+09:00"
   },
   "sec": {
     "NVDA": {
@@ -507,17 +507,17 @@
     "market": {
       "state": "cached",
       "last_success": "2026-12-17T09:47:56+00:00",
-      "last_attempt": "2026-12-24T02:38:17+00:00"
+      "last_attempt": "2026-12-24T10:21:02+00:00"
     },
     "forecast": {
       "state": "pending",
       "last_success": "2026-12-17T02:25:00+00:00",
-      "last_attempt": "2026-12-24T02:38:27+00:00"
+      "last_attempt": "2026-12-24T10:21:12+00:00"
     },
     "dart": {
       "state": "ok",
-      "last_success": "2026-12-24T02:38:12+00:00",
-      "last_attempt": "2026-12-24T02:38:12+00:00"
+      "last_success": "2026-12-24T10:21:00+00:00",
+      "last_attempt": "2026-12-24T10:21:00+00:00"
     },
     "exports:8542": {
       "state": "ok",
@@ -531,13 +531,13 @@
     },
     "sec:NVDA": {
       "state": "ok",
-      "last_success": "2026-12-24T02:38:13+00:00",
-      "last_attempt": "2026-12-24T02:38:13+00:00"
+      "last_success": "2026-12-24T10:21:01+00:00",
+      "last_attempt": "2026-12-24T10:21:01+00:00"
     },
     "sec:AAPL": {
       "state": "ok",
-      "last_success": "2026-12-24T02:38:13+00:00",
-      "last_attempt": "2026-12-24T02:38:13+00:00"
+      "last_success": "2026-12-24T10:21:01+00:00",
+      "last_attempt": "2026-12-24T10:21:01+00:00"
     },
     "analysis:NVDA": {
       "state": "ok",
