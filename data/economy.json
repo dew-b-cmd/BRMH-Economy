@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T02:09:22+00:00",
+  "checked": "2026-12-28T11:28:25+00:00",
   "exports": [
     {
       "hs_code": "8542",
@@ -25,65 +25,65 @@
   "dart": {
     "items": [
       {
-        "receipt": "20261228900145",
+        "receipt": "20261228900874",
         "received": "20261228",
-        "company": "다보링크",
-        "report": "주주명부폐쇄기간또는기준일설정              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900145"
+        "company": "스코넥",
+        "report": "주권매매거래정지해제              (상장폐지에 따른 정리매매 개시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900874"
       },
       {
-        "receipt": "20261228900142",
+        "receipt": "20261228900858",
         "received": "20261228",
-        "company": "파인테크닉스",
-        "report": "기업설명회(IR)개최              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900142"
+        "company": "광진실업",
+        "report": "소송등의제기ㆍ신청(경영권분쟁소송)              (직무집행정지 및 직무대행자선임신청)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900858"
       },
       {
-        "receipt": "20261228900090",
+        "receipt": "20261228900810",
         "received": "20261228",
-        "company": "에이치브이엠",
-        "report": "[기재정정]영업실적등에대한전망(공정공시)              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900090"
+        "company": "스코넥",
+        "report": "기타시장안내              (코스닥시장위원회 개최 결과 및 상장폐지 결정 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900810"
       },
       {
-        "receipt": "20261228800154",
+        "receipt": "20261228900800",
         "received": "20261228",
-        "company": "한전KPS",
-        "report": "대표이사(대표집행임원)변경(안내공시)              ",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800154"
+        "company": "비케이홀딩스",
+        "report": "[기재정정]주주총회소집결의              (임시주주총회)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900800"
       },
       {
-        "receipt": "20261228000148",
+        "receipt": "20261228900792",
         "received": "20261228",
-        "company": "NH투자증권",
-        "report": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000148"
+        "company": "코윈로보틱스",
+        "report": "배당락              (주식배당)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900792"
       },
       {
-        "receipt": "20261228000146",
+        "receipt": "20261228900791",
         "received": "20261228",
-        "company": "주성코퍼레이션",
-        "report": "합병등종료보고서(합병)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000146"
+        "company": "동운아나텍",
+        "report": "배당락              (주식배당)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900791"
       },
       {
-        "receipt": "20261228000145",
+        "receipt": "20261228900790",
         "received": "20261228",
-        "company": "NH투자증권",
-        "report": "일괄신고추가서류(파생결합증권-주가연계증권)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000145"
+        "company": "에프에스티",
+        "report": "배당락              (주식배당)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900790"
       },
       {
-        "receipt": "20261228000144",
+        "receipt": "20261228801224",
         "received": "20261228",
-        "company": "DB증권",
-        "report": "투자설명서(일괄신고)",
-        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000144"
+        "company": "대동",
+        "report": "부도발생(종속회사의주요경영사항)              ",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228801224"
       }
     ],
     "start": "2026-12-22",
     "end": "2026-12-28",
-    "checked_at": "2026-12-28T11:09:07+09:00"
+    "checked_at": "2026-12-28T20:28:14+09:00"
   },
   "sec": {
     "NVDA": {
@@ -507,37 +507,37 @@
     "market": {
       "state": "cached",
       "last_success": "2026-12-17T09:47:56+00:00",
-      "last_attempt": "2026-12-28T02:09:10+00:00"
+      "last_attempt": "2026-12-28T11:28:14+00:00"
     },
     "forecast": {
       "state": "pending",
       "last_success": "2026-12-17T02:25:00+00:00",
-      "last_attempt": "2026-12-28T02:09:20+00:00"
+      "last_attempt": "2026-12-28T11:28:24+00:00"
     },
     "dart": {
       "state": "ok",
-      "last_success": "2026-12-28T02:09:06+00:00",
-      "last_attempt": "2026-12-28T02:09:06+00:00"
+      "last_success": "2026-12-28T11:28:13+00:00",
+      "last_attempt": "2026-12-28T11:28:13+00:00"
     },
     "exports:8542": {
       "state": "ok",
-      "last_success": "2026-12-27T10:15:34+00:00",
-      "last_attempt": "2026-12-27T10:15:34+00:00"
+      "last_success": "2026-12-28T11:28:10+00:00",
+      "last_attempt": "2026-12-28T11:28:10+00:00"
     },
     "exports:3304": {
       "state": "ok",
-      "last_success": "2026-12-27T10:15:36+00:00",
-      "last_attempt": "2026-12-27T10:15:36+00:00"
+      "last_success": "2026-12-28T11:28:12+00:00",
+      "last_attempt": "2026-12-28T11:28:12+00:00"
     },
     "sec:NVDA": {
       "state": "ok",
-      "last_success": "2026-12-28T02:09:07+00:00",
-      "last_attempt": "2026-12-28T02:09:07+00:00"
+      "last_success": "2026-12-28T11:28:14+00:00",
+      "last_attempt": "2026-12-28T11:28:14+00:00"
     },
     "sec:AAPL": {
       "state": "ok",
-      "last_success": "2026-12-28T02:09:07+00:00",
-      "last_attempt": "2026-12-28T02:09:07+00:00"
+      "last_success": "2026-12-28T11:28:14+00:00",
+      "last_attempt": "2026-12-28T11:28:14+00:00"
     },
     "analysis:NVDA": {
       "state": "ok",
